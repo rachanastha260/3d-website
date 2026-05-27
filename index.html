@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaMagic Fish Shop - Underwater Paradise</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M20 5C25 8 30 8 35 10C35 20 30 30 20 35C10 30 5 20 5 10C10 8 15 8 20 5Z" fill="#0ea5e9" opacity="0.8"/>
+                    <circle cx="22" cy="15" r="2" fill="#000"/>
+                </svg>
+                <span>AquaMagic</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#feeding">Feeding</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="underwater-bg">
+            <div class="water-layer layer-1"></div>
+            <div class="water-layer layer-2"></div>
+            <div class="water-layer layer-3"></div>
+            <canvas id="bubbleCanvas"></canvas>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to AquaMagic</h1>
+            <p class="hero-subtitle">Dive into an underwater paradise of wonder and beauty</p>
+            <button class="cta-button">Explore Our Story</button>
+        </div>
+
+        <!-- Floating Fish -->
+        <div class="floating-fish fish-1">
+            <svg viewBox="0 0 60 40" width="80" height="50">
+                <ellipse cx="30" cy="20" rx="20" ry="15" fill="#ff6b6b" opacity="0.8"/>
+                <circle cx="40" cy="20" r="8" fill="#ff6b6b" opacity="0.8"/>
+                <circle cx="48" cy="18" r="4" fill="#1a1a1a"/>
+                <polygon points="50,20 58,15 58,25" fill="#ff6b6b" opacity="0.8"/>
+                <polygon points="20,25 15,28 12,25" fill="#ffd700"/>
+                <polygon points="20,15 15,12 12,15" fill="#ffd700"/>
+            </svg>
+        </div>
+
+        <div class="floating-fish fish-2">
+            <svg viewBox="0 0 60 40" width="80" height="50">
+                <ellipse cx="30" cy="20" rx="20" ry="15" fill="#4ecdc4" opacity="0.8"/>
+                <circle cx="40" cy="20" r="8" fill="#4ecdc4" opacity="0.8"/>
+                <circle cx="48" cy="20" r="4" fill="#1a1a1a"/>
+                <polygon points="50,20 58,15 58,25" fill="#4ecdc4" opacity="0.8"/>
+                <polygon points="20,25 15,28 12,25" fill="#95e1d3"/>
+                <polygon points="20,15 15,12 12,15" fill="#95e1d3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Story Section 1 -->
+    <section id="story" class="story-section story-1">
+        <div class="story-container">
+            <div class="story-content">
+                <h2 class="story-title">Our Magical Journey Begins</h2>
+                <p class="story-text">
+                    In the heart of an enchanted coral kingdom, AquaMagic was born. What started as a small dream 
+                    to share the wonders of aquatic life has blossomed into a thriving sanctuary of marine marvels. 
+                    Each fish in our collection carries its own story, its own magic, waiting to transform your home 
+                    into an underwater paradise.
+                </p>
+            </div>
+            <div class="story-visual">
+                <div class="coral-reef">
+                    <div class="coral coral-1"></div>
+                    <div class="coral coral-2"></div>
+                    <div class="coral coral-3"></div>
+                    <div class="seaweed seaweed-1"></div>
+                    <div class="seaweed seaweed-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section 2 -->
+    <section class="story-section story-2">
+        <div class="story-container">
+            <div class="story-visual">
+                <div class="fish-showcase">
+                    <div class="showcase-fish fish-rainbow">
+                        <svg viewBox="0 0 100 80" width="200" height="160">
+                            <defs>
+                                <linearGradient id="rainbowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff0000;stop-opacity:1" />
+                                    <stop offset="20%" style="stop-color:#ff7f00;stop-opacity:1" />
+                                    <stop offset="40%" style="stop-color:#ffff00;stop-opacity:1" />
+                                    <stop offset="60%" style="stop-color:#00ff00;stop-opacity:1" />
+                                    <stop offset="80%" style="stop-color:#0000ff;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#8f00ff;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <ellipse cx="50" cy="40" rx="30" ry="22" fill="url(#rainbowGradient)" opacity="0.9"/>
+                            <circle cx="70" cy="40" r="12" fill="url(#rainbowGradient)" opacity="0.9"/>
+                            <circle cx="80" cy="40" r="6" fill="#000"/>
+                            <polygon points="85,40 95,35 95,45" fill="url(#rainbowGradient)" opacity="0.9"/>
+                            <polygon points="30,50 25,60 20,50" fill="#ffff00" opacity="0.7"/>
+                            <polygon points="30,30 25,20 20,30" fill="#ffff00" opacity="0.7"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="story-content">
+                <h2 class="story-title">Discover Incredible Diversity</h2>
+                <p class="story-text">
+                    From vibrant rainbow fish to mysterious deep-sea dwellers, our collection spans the entire spectrum 
+                    of aquatic beauty. Each species is carefully selected and nurtured, ensuring they thrive in their new homes. 
+                    We believe every aquarium should tell a story of wonder.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section 3 -->
+    <section class="story-section story-3">
+        <div class="story-container">
+            <div class="story-content">
+                <h2 class="story-title">Sustainable Ocean Practices</h2>
+                <p class="story-text">
+                    We're committed to preserving our oceans for future generations. All our fish are ethically sourced, 
+                    and a portion of every sale supports marine conservation efforts worldwide. By choosing AquaMagic, 
+                    you're not just bringing home beauty—you're helping protect the real underwater kingdoms.
+                </p>
+            </div>
+            <div class="story-visual">
+                <div class="ocean-wave">
+                    <svg class="wave" viewBox="0 0 1000 100" preserveAspectRatio="xMidYMid slice">
+                        <path d="M0,50 Q250,0 500,50 T1000,50 L1000,100 L0,100 Z" fill="#0ea5e9" opacity="0.5"/>
+                    </svg>
+                    <svg class="wave" viewBox="0 0 1000 100" preserveAspectRatio="xMidYMid slice">
+                        <path d="M0,60 Q250,20 500,60 T1000,60 L1000,100 L0,100 Z" fill="#06b6d4" opacity="0.7"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection-section">
+        <h2 class="section-title">Our Magnificent Collection</h2>
+        <div class="fish-grid">
+            <div class="fish-card">
+                <div class="fish-card-visual">
+                    <svg viewBox="0 0 100 80" width="150" height="120">
+                        <ellipse cx="50" cy="40" rx="28" ry="18" fill="#ff6b6b"/>
+                        <circle cx="72" cy="40" r="10" fill="#ff6b6b"/>
+                        <circle cx="82" cy="40" r="5" fill="#000"/>
+                        <polygon points="87,40 97,35 97,45" fill="#ff6b6b"/>
+                        <polygon points="28,48 23,58 18,48" fill="#ffd700"/>
+                        <polygon points="28,32 23,22 18,32" fill="#ffd700"/>
+                    </svg>
+                </div>
+                <h3>Scarlet Serenity</h3>
+                <p>Brilliant red coloring with golden fins</p>
+            </div>
+
+            <div class="fish-card">
+                <div class="fish-card-visual">
+                    <svg viewBox="0 0 100 80" width="150" height="120">
+                        <ellipse cx="50" cy="40" rx="28" ry="18" fill="#4ecdc4"/>
+                        <circle cx="72" cy="40" r="10" fill="#4ecdc4"/>
+                        <circle cx="82" cy="40" r="5" fill="#000"/>
+                        <polygon points="87,40 97,35 97,45" fill="#4ecdc4"/>
+                        <polygon points="28,48 23,58 18,48" fill="#95e1d3"/>
+                        <polygon points="28,32 23,22 18,32" fill="#95e1d3"/>
+                    </svg>
+                </div>
+                <h3>Turquoise Treasure</h3>
+                <p>Shimmering turquoise with elegant movements</p>
+            </div>
+
+            <div class="fish-card">
+                <div class="fish-card-visual">
+                    <svg viewBox="0 0 100 80" width="150" height="120">
+                        <ellipse cx="50" cy="40" rx="28" ry="18" fill="#ffd700"/>
+                        <circle cx="72" cy="40" r="10" fill="#ffd700"/>
+                        <circle cx="82" cy="40" r="5" fill="#000"/>
+                        <polygon points="87,40 97,35 97,45" fill="#ffd700"/>
+                        <polygon points="28,48 23,58 18,48" fill="#ff6b6b"/>
+                        <polygon points="28,32 23,22 18,32" fill="#ff6b6b"/>
+                    </svg>
+                </div>
+                <h3>Golden Guardian</h3>
+                <p>Radiant golden hue with majestic presence</p>
+            </div>
+
+            <div class="fish-card">
+                <div class="fish-card-visual">
+                    <svg viewBox="0 0 100 80" width="150" height="120">
+                        <ellipse cx="50" cy="40" rx="28" ry="18" fill="#9b59b6"/>
+                        <circle cx="72" cy="40" r="10" fill="#9b59b6"/>
+                        <circle cx="82" cy="40" r="5" fill="#000"/>
+                        <polygon points="87,40 97,35 97,45" fill="#9b59b6"/>
+                        <polygon points="28,48 23,58 18,48" fill="#e1bee7"/>
+                        <polygon points="28,32 23,22 18,32" fill="#e1bee7"/>
+                    </svg>
+                </div>
+                <h3>Mystic Violet</h3>
+                <p>Enchanting purple with mystical charm</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feeding Page -->
+    <section id="feeding" class="feeding-section">
+        <div class="feeding-container">
+            <h2 class="section-title">Interactive Fish Feeding</h2>
+            <p class="feeding-subtitle">Click or tap to feed the fish! Watch them come alive!</p>
+            
+            <div class="aquarium">
+                <canvas id="aquariumCanvas"></canvas>
+                <div class="feeding-info">
+                    <p>🍽️ Click anywhere to drop food</p>
+                    <p>⏱️ Feed responsibly - fish need rest too!</p>
+                </div>
+            </div>
+
+            <div class="feeding-tips">
+                <h3>Fish Care Tips</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4>🌡️ Temperature</h4>
+                        <p>Maintain 72-76°F for optimal health</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>💧 Water Quality</h4>
+                        <p>Change 25% of water weekly</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🍲 Feeding Schedule</h4>
+                        <p>Feed small amounts 2-3 times daily</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🏠 Tank Size</h4>
+                        <p>Minimum 20 gallons for most species</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📍 Location</h3>
+                        <p>123 Coral Lane, Ocean City, OC 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>✉️ Email</h3>
+                        <p>hello@aquamagic.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕒 Hours</h3>
+                        <p>Mon-Fri: 10AM - 6PM<br>Sat-Sun: 12PM - 5PM</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 AquaMagic Fish Shop. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bubbles.js"></script>
+    <script src="feeding.js"></script>
+    <script src="scroll-animations.js"></script>
+</body>
+</html>
